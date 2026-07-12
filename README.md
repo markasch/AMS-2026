@@ -1,2 +1,101 @@
 # AMS-2026
 
+These are the lecture notes and example files for **Machine Learning and Applications** in the framework of the 2026 African Mathematical Schools training, held in July 2026, at [UBI](https://www.ubi.pt/) in Beira, Mozambique.
+
+The objective of this course is to present machine learning for solving environmental problems. 
+
+The prerequisites are:
+
+- basic statistics,
+- python coding.
+
+The course will consist of lectures and examples. To reproduce the examples, one needs to set up a python software environment, as explained [here](./02Examples/00_setup.pdf).
+
+--- 
+
+## Lesson 1
+
+
+[Introduction to Machine Learning](./01Lessons/01_intro_EDA.pdf): 
+
+- overview, 
+- setting, 
+- history, 
+- definitions,
+- probility and statistics for ML. 
+
+
+[Examples](./02Examples)
+
+- EDA
+- EDA
+
+--- 
+
+## Lesson 2
+
+
+[Exploratory Data Analysis](./001Lessons/02_super_lr.pdf):
+
+ 1. Theory of Linear Regression.
+ 2. 
+ 3. Examples.
+
+[Examples](./02Examples)
+
+- A
+- B
+
+--- 
+
+## Lesson 3
+
+
+[Supervised learning](./01Lessons/03_super_NN.pdf):  
+  
+  1. Regression.
+  2. k-NN.
+  3. Support Vector Machines.
+  4. Neural networks.
+
+[Examples](./02Examples)
+
+- EDA and Regression Diagnostics [notebook](./02Examples/EDA_and_Regression_Diagnostics.ipynb)
+- EDA for Pima Indians Diabetes Study [notebook](./02Examples/EDA-pima-indians-diabetes.ipynb)
+ 
+---
+ 
+## Lesson 4
+
+
+[Resampling](./01Lessons/04_resample.pdf):  
+  
+   1. Train-test splits.
+   2. Cross-validation.
+   3. Hyperparameter tuning.
+
+[Examples](./02Examples)
+
+- A
+- B
+ 
+ ---
+ 
+## Lesson 5
+
+
+[Unsupervised Learning](./01Lessons/05_unsuper.pdf):  
+  
+   1. k-means.
+   2. Principal Component Analysis (PCA).
+   3. Clustering methods.
+ 
+[Examples](./02Examples)
+
+- A
+- B
+  
+ ---
+ 
+ 
+ 
