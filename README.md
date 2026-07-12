@@ -27,8 +27,8 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Examples](./02Examples)
 
-- EDA
-- EDA
+- EDA and Regression Diagnostics [notebook](./02Examples/EDA_and_Regression_Diagnostics.ipynb)
+- EDA for Pima Indians Diabetes Study [notebook](./02Examples/EDA-pima-indians-diabetes.ipynb)
 
 --- 
 
@@ -60,8 +60,8 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Examples](./02Examples)
 
-- EDA and Regression Diagnostics [notebook](./02Examples/EDA_and_Regression_Diagnostics.ipynb)
-- EDA for Pima Indians Diabetes Study [notebook](./02Examples/EDA-pima-indians-diabetes.ipynb)
+- A
+- B
  
 ---
  
