@@ -18,11 +18,11 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Introduction to Machine Learning](./01Lessons/01_intro_EDA.pdf): 
 
-- overview, 
-- setting, 
-- history, 
+- overview,  
 - definitions,
-- probility and statistics for ML. 
+- probility and statistics for ML,
+- bias-variance trade-off,
+- precision-recall compromise.
 
 
 [Examples](./02Examples)
@@ -37,14 +37,14 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Exploratory Data Analysis](./001Lessons/02_super_lr.pdf):
 
- 1. Theory of Linear Regression.
+ 1. EDA.
  2. 
  3. Examples.
 
 [Examples](./02Examples)
 
-- A
-- B
+- EDA and Regression Diagnostics [notebook](./02Examples/EDA_and_Regression_Diagnostics.ipynb)
+- EDA for Pima Indians Diabetes Study [notebook](./02Examples/EDA-pima-indians-diabetes.ipynb)
 
 --- 
 
