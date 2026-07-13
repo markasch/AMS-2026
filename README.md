@@ -60,8 +60,9 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Examples](./02Examples)
 
-- A
-- B
+- Simple linear regression using R, python and scikit-learn -- [R version](./02Examples/SLR.rmd), [python version](./02Examples/SLRpy.ipynb),  [sklearn version](./02Examples/SLRskl.ipynb)
+- Nonlinear regression of photosynthesis data -- [data](./02Examples/photo.csv), [R notebook](./02Examples/lin_reg_photo.Rmd)
+- Multiple linear regression of concrete strength data [data](./02Examples/ConcreteStrength.csv), 
  
 ---
  

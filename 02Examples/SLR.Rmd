@@ -1,0 +1,18 @@
+---
+output:
+  pdf_document: default
+  html_notebook: default
+---
+
+```{r}
+# Simple Linear Regression 
+x <- c(7, 3, 4, 6, 10, 9)
+y <- c(276, 43, 82, 136, 417, 269)
+SLRmodel <- lm(y~x)
+coefs <- coef(SLRmodel)
+plot(x, y, pch=20,col="red", xlab="Number ", ylab="Time (sec.)")
+abline(coefs[1],coefs[2])
+# diagnostics
+summary(SLRmodel)
+```
+
