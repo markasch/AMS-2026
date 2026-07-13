@@ -35,7 +35,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 ## Lesson 2
 
 
-[Exploratory Data Analysis](./001Lessons/02_super_lr.pdf):
+[Exploratory Data Analysis](./001Lessons/01_intro_EDA.pdf):
 
  1. EDA.
  2. 
@@ -51,7 +51,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 ## Lesson 3
 
 
-[Supervised learning](./01Lessons/03_super_NN.pdf):  
+[Supervised learning](./01Lessons/02_super_lr.pdf):  
   
   1. Regression.
   2. k-NN.
@@ -69,7 +69,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 ## Lesson 4
 
 
-[Resampling](./01Lessons/04_resample.pdf):  
+[Resampling](./01Lessons/03_resample.pdf):  
   
    1. Train-test splits.
    2. Cross-validation.
@@ -85,7 +85,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 ## Lesson 5
 
 
-[Unsupervised Learning](./01Lessons/05_unsuper.pdf):  
+[Unsupervised Learning](./01Lessons/04_unsuper.pdf):  
   
    1. k-means.
    2. Principal Component Analysis (PCA).
