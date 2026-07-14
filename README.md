@@ -68,7 +68,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 ## Lesson 4
 
 
-[Resampling](./01Lessons/03_resample.pdf):  
+[Resampling](./01Lessons/03_cv_tune.pdf):  
   
    1. Train-test splits.
    2. Cross-validation.
