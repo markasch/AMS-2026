@@ -38,8 +38,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 [Exploratory Data Analysis](./001Lessons/01_intro_EDA.pdf):
 
  1. EDA.
- 2. 
- 3. Examples.
+ 2. Examples.
 
 [Examples](./02Examples)
 
@@ -61,8 +60,8 @@ The course will consist of lectures and examples. To reproduce the examples, one
 [Examples](./02Examples)
 
 - Simple linear regression using R, python and scikit-learn -- [R version](./02Examples/SLR.rmd), [python version](./02Examples/SLRpy.ipynb),  [sklearn version](./02Examples/SLRskl.ipynb)
-- Nonlinear regression of photosynthesis data -- [data](./02Examples/photo.csv), [R notebook](./02Examples/lin_reg_photo.Rmd)
-- Multiple linear regression of concrete strength data [data](./02Examples/ConcreteStrength.csv), 
+- Nonlinear regression of photosynthesis data -- [data](./02Examples/photo.csv), [R notebook](lin_reg_photo.Rmd)
+- Multiple linear regression of concrete strength data [data](./02Examples/ConcreteStrength.csv), [notebook](./02Examples/mlreg_concrete.ipynb)
  
 ---
  
@@ -98,5 +97,10 @@ The course will consist of lectures and examples. To reproduce the examples, one
   
  ---
  
+ 
+## To Go Further
+
+This short course has emphasized the **why**, more than the **how**. For a much more detailed course, also covering Scientific Machine Learning, please consult the CSU-2023 [website](https://sites.google.com/view/csu2023/home)  and github [repository](https://github.com/markasch/CSU-IMU-2023).
+
  
  
