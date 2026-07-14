@@ -76,8 +76,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 [Examples](./02Examples)
 
-- A
-- B
+- See Lesson
  
  ---
  
@@ -92,8 +91,7 @@ The course will consist of lectures and examples. To reproduce the examples, one
  
 [Examples](./02Examples)
 
-- A
-- B
+- See Lesson
   
  ---
  
