@@ -1,6 +1,6 @@
 # AMS-2026
 
-These are the lecture notes and example files for **Machine Learning and Applications** in the framework of the 2026 African Mathematical Schools training, held in July 2026, at [UBI](https://www.ubi.pt/) in Beira, Mozambique.
+These are the lecture notes and example files for **Machine Learning and Applications** in the framework of the 2026 African Mathematical Schools training, held in July 2026, at [UniZambeze](https://unizambeze.ac.mz/) in Beira, Mozambique.
 
 The objective of this course is to present machine learning for solving environmental problems. 
 
