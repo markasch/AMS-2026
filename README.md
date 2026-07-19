@@ -74,9 +74,8 @@ The course will consist of lectures and examples. To reproduce the examples, one
    2. Cross-validation.
    3. Hyperparameter tuning.
 
-[Examples](./02Examples)
+[Examples-CMU23](https://sites.google.com/view/csu2023/basic-course)
 
-- See Lesson
  
  ---
  
@@ -89,9 +88,8 @@ The course will consist of lectures and examples. To reproduce the examples, one
    2. Principal Component Analysis (PCA).
    3. Clustering methods.
  
-[Examples](./02Examples)
+[Examples-CMU23](https://sites.google.com/view/csu2023/basic-course)
 
-- See Lesson
   
  ---
  
@@ -100,5 +98,6 @@ The course will consist of lectures and examples. To reproduce the examples, one
 
 This short course has emphasized the **why**, more than the **how**. For a much more detailed course, also covering Scientific Machine Learning, please consult the CSU-2023 [website](https://sites.google.com/view/csu2023/home)  and github [repository](https://github.com/markasch/CSU-IMU-2023).
 
+See also the lists of references at the end of each lesson.
  
  
